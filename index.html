@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; img-src 'self' data:; font-src 'self' https://fonts.gstatic.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Sarmand Farhad — Software Engineer</title>
+  <meta name="description" content="Sarmand Farhad — Full-Stack & Mobile App Developer (Laravel, React, React Native, Node.js, Python), Salesforce Developer, Senior Data Analyst (Tableau & Power BI) and AI engineer in Erbil, Kurdistan Region, Iraq.">
+  <meta name="author" content="Sarmand Farhad">
+  <meta name="theme-color" content="#07090f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sarmand Farhad — Software Engineer">
+  <meta property="og:description" content="Full-Stack · Mobile Apps · Salesforce · Tableau & Power BI · AI/LLM systems.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Preloader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__mark"><span>S</span><span>F</span></div>
+    <div class="loader__bar"><i></i></div>
+  </div>
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <header class="nav" id="top">
+    <div class="nav__inner">
+      <a href="#top" class="brand" aria-label="Sarmand Farhad — home">
+        <span class="brand__mark">SF</span>
+        <span class="brand__name">Sarmand<b>.</b></span>
+      </a>
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#expertise">Services</a>
+        <a href="#mobile">Mobile</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle colour theme">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <a class="btn btn--primary btn--sm nav__cta" href="#contact">Hire me</a>
+        <button class="icon-btn nav__burger" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="blob blob--1"></div><div class="blob blob--2"></div><div class="blob blob--3"></div>
+        <div class="grid-lines"></div>
+      </div>
+
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="badge in" data-in="1"><span class="pulse" aria-hidden="true"></span> Available for freelance &amp; full-time roles</p>
+          <h1 class="hero__title">
+            <span class="line"><span class="word in" data-in="2">Hi, I'm</span></span>
+            <span class="line"><span class="word in gradient-text" data-in="3">Sarmand Farhad</span></span>
+          </h1>
+          <p class="hero__role in" data-in="4">
+            <span class="hero__role-pre">I build as a</span>
+            <span class="typed" id="typed" aria-live="polite">Full-Stack Engineer</span><span class="caret" aria-hidden="true"></span>
+          </p>
+          <p class="lead in" data-in="5">Web &amp; mobile apps with Laravel, React, React Native, Node.js and Python. Salesforce Developer and Senior Data Analyst on Tableau &amp; Power BI. I've shipped production apps for <strong>SSK Transport</strong> and <strong>saaeda.com</strong>.</p>
+          <div class="hero__cta in" data-in="6">
+            <a class="btn btn--primary magnetic" href="#projects">
+              <span>See my work</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--ghost magnetic" href="assets/Sarmand-Farhad-CV.pdf" download>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+              <span>Download CV</span>
+            </a>
+          </div>
+          <ul class="hero__meta in" data-in="7">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Erbil, Kurdistan · Iraq</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Remote worldwide</li>
+          </ul>
+        </div>
+
+        <!-- Hero device -->
+        <div class="hero__visual in" data-in="4" aria-hidden="true">
+          <div class="orbit orbit--1"><span class="chip">Laravel</span></div>
+          <div class="orbit orbit--2"><span class="chip">React Native</span></div>
+          <div class="orbit orbit--3"><span class="chip">Salesforce</span></div>
+          <div class="orbit orbit--4"><span class="chip">Power BI</span></div>
+
+          <div class="phone phone--hero float">
+            <div class="phone__notch"></div>
+            <div class="phone__screen screen-chat">
+              <div class="app-bar"><span class="app-dot"></span><b>AI Support</b><em>online</em></div>
+              <div class="chat" id="heroChat">
+                <div class="msg msg--in">Hi! How can I help you today?</div>
+                <div class="msg msg--out">Where is my shipment #4821?</div>
+                <div class="msg msg--in">It left Erbil at 09:40 and arrives in 2 hours 🚚</div>
+                <div class="msg msg--out">Great, thanks!</div>
+                <div class="msg msg--in typing"><i></i><i></i><i></i></div>
+              </div>
+              <div class="chat-input"><span>Type a message…</span><b></b></div>
+            </div>
+          </div>
+
+          <div class="float-card float-card--a float">
+            <small>Chatbot resolution</small>
+            <strong><span class="count" data-to="85">0</span>%+</strong>
+            <div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="float-card float-card--b float">
+            <small>RAG accuracy</small>
+            <strong><span class="count" data-to="90">0</span>%+</strong>
+            <div class="ring"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15"/><circle class="ring__val" cx="18" cy="18" r="15"/></svg></div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ================= MARQUEE ================= -->
+    <div class="marquee" aria-label="Technologies">
+      <div class="marquee__track">
+        <ul>
+          <li>Laravel</li><li>PHP</li><li>React</li><li>React Native</li><li>Node.js</li><li>Python</li><li>FastAPI</li><li>Salesforce</li><li>Apex</li><li>LWC</li><li>Tableau</li><li>Power BI</li><li>SQL</li><li>MySQL</li><li>LangChain</li><li>Docker</li>
+        </ul>
+        <ul aria-hidden="true">
+          <li>Laravel</li><li>PHP</li><li>React</li><li>React Native</li><li>Node.js</li><li>Python</li><li>FastAPI</li><li>Salesforce</li><li>Apex</li><li>LWC</li><li>Tableau</li><li>Power BI</li><li>SQL</li><li>MySQL</li><li>LangChain</li><li>Docker</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="wrap about">
+        <div class="about__head reveal">
+          <p class="kicker"><span>01</span> About me</p>
+          <h2>I turn business problems into <em class="gradient-text">secure, beautiful software.</em></h2>
+        </div>
+        <div class="about__body">
+          <p class="reveal">I'm a Software Engineer from Koya University who works across the whole product: <strong>web and mobile apps</strong>, <strong>Salesforce CRM</strong>, <strong>business intelligence</strong> and <strong>applied AI</strong>. I can take an idea from the database schema to the app on your phone to the dashboard your managers read every morning.</p>
+          <p class="reveal">As a freelancer I've built multiple applications for <strong>SSK Transport</strong> and <strong>saaeda.com</strong>. Security is built in from day one: authentication, role-based access, validated input and hardened deployments.</p>
+          <div class="stats reveal">
+            <div class="stat"><strong><span class="count" data-to="5">0</span></strong><small>Disciplines: web, mobile, CRM, BI, AI</small></div>
+            <div class="stat"><strong><span class="count" data-to="100">0</span>K+</strong><small>Documents indexed with sub-second search</small></div>
+            <div class="stat"><strong><span class="count" data-to="97">0</span>%+</strong><small>ML model accuracy (MNIST)</small></div>
+            <div class="stat"><strong><span class="count" data-to="3">0</span></strong><small>Languages: Kurdish, Arabic, English</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="section section--alt" id="expertise">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <p class="kicker"><span>02</span> What I do</p>
+          <h2>Five disciplines. <span class="muted">One engineer.</span></h2>
+        </div>
+        <div class="services">
+          <article class="svc spotlight reveal">
+            <div class="svc__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 4l-4 16"/></svg></div>
+            <h3>Full-Stack Web</h3>
+            <p>Secure web apps with Laravel and Node.js back ends and React front ends: REST APIs, authentication, roles, payments and admin dashboards.</p>
+            <ul class="tags"><li>Laravel</li><li>React</li><li>Node.js</li><li>Python</li><li>MySQL</li></ul>
+          </article>
+          <article class="svc spotlight reveal">
+            <div class="svc__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div>
+            <h3>Mobile Apps</h3>
+            <p>Cross-platform iOS and Android apps with React Native, connected to secure APIs, with smooth UI, push notifications and offline-friendly data.</p>
+            <ul class="tags"><li>React Native</li><li>iOS</li><li>Android</li><li>REST APIs</li></ul>
+          </article>
+          <article class="svc spotlight reveal">
+            <div class="svc__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4.5 4.5 0 0 1-.6-9A6 6 0 0 1 18 8.5a4.5 4.5 0 0 1-.5 9.5z"/></svg></div>
+            <h3>Salesforce Developer</h3>
+            <p>Custom CRM on Salesforce: Apex classes and triggers, Lightning Web Components, Flows, validation rules and integrations.</p>
+            <ul class="tags"><li>Apex</li><li>LWC</li><li>Flows</li><li>SOQL</li></ul>
+          </article>
+          <article class="svc spotlight reveal">
+            <div class="svc__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+            <h3>Data &amp; BI (Senior)</h3>
+            <p>Decision-ready Tableau and Power BI dashboards built on solid SQL, ETL and data modelling, turning raw data into KPIs leaders act on.</p>
+            <ul class="tags"><li>Tableau</li><li>Power BI</li><li>DAX</li><li>SQL</li></ul>
+          </article>
+          <article class="svc spotlight reveal">
+            <div class="svc__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7" width="14" height="12" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9.5 16h5"/></svg></div>
+            <h3>AI &amp; LLM</h3>
+            <p>AI assistants with RAG, semantic search and multi-agent workflows using LangChain, vector databases and OpenAI, Claude and Gemini models.</p>
+            <ul class="tags"><li>LangChain</li><li>RAG</li><li>ChromaDB</li><li>PyTorch</li></ul>
+          </article>
+          <article class="svc svc--cta spotlight reveal">
+            <h3>Have a project in mind?</h3>
+            <p>From an MVP to a full enterprise system, let's talk about what you need.</p>
+            <a class="btn btn--primary magnetic" href="#contact"><span>Start a project</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MOBILE APPS ================= -->
+    <section class="section mobile" id="mobile">
+      <div class="wrap">
+        <div class="section__head section__head--center reveal">
+          <p class="kicker"><span>03</span> Mobile apps</p>
+          <h2>Apps that live <span class="gradient-text">in your pocket.</span></h2>
+          <p class="lead">Native-feeling iOS and Android apps built with React Native, backed by secure Laravel and Node.js APIs.</p>
+        </div>
+
+        <div class="phones">
+          <!-- Phone 1 : Transport -->
+          <figure class="phone-card reveal">
+            <div class="phone tilt">
+              <div class="phone__notch"></div>
+              <div class="phone__screen screen-trips">
+                <div class="app-head">
+                  <small>Good morning 👋</small>
+                  <b>Today's trips</b>
+                </div>
+                <div class="route">
+                  <svg viewBox="0 0 200 90" preserveAspectRatio="none"><path class="route__path" d="M10 75 C 50 10, 90 90, 130 35 S 185 20, 190 15"/></svg>
+                  <span class="pin pin--a"></span><span class="pin pin--b"></span>
+                </div>
+                <div class="trip"><span class="trip__dot ok"></span><div><b>Erbil → Duhok</b><small>Delivered · 08:20</small></div></div>
+                <div class="trip"><span class="trip__dot live"></span><div><b>Erbil → Sulaymaniyah</b><small>On the road · ETA 2h</small></div></div>
+                <div class="trip"><span class="trip__dot wait"></span><div><b>Erbil → Kirkuk</b><small>Scheduled · 15:00</small></div></div>
+                <div class="tabbar"><i class="on"></i><i></i><i></i><i></i></div>
+              </div>
+            </div>
+            <figcaption><b>SSK Transport</b><span>Trips, fleet &amp; delivery tracking</span></figcaption>
+          </figure>
+
+          <!-- Phone 2 : Analytics -->
+          <figure class="phone-card phone-card--mid reveal">
+            <div class="phone tilt">
+              <div class="phone__notch"></div>
+              <div class="phone__screen screen-stats">
+                <div class="app-head"><small>Overview</small><b>Business insights</b></div>
+                <div class="kpis">
+                  <div><small>Revenue</small><b>+24%</b></div>
+                  <div><small>Orders</small><b>1,284</b></div>
+                </div>
+                <div class="chart">
+                  <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                </div>
+                <div class="list-row"><span></span><div><b></b><small></small></div><em>+12%</em></div>
+                <div class="list-row"><span></span><div><b></b><small></small></div><em>+8%</em></div>
+                <div class="tabbar"><i></i><i class="on"></i><i></i><i></i></div>
+              </div>
+            </div>
+            <figcaption><b>saaeda.com</b><span>Users, admin &amp; live insights</span></figcaption>
+          </figure>
+
+          <!-- Phone 3 : AI chat -->
+          <figure class="phone-card reveal">
+            <div class="phone tilt">
+              <div class="phone__notch"></div>
+              <div class="phone__screen screen-chat">
+                <div class="app-bar"><span class="app-dot"></span><b>AI Assistant</b><em>online</em></div>
+                <div class="chat chat--loop">
+                  <div class="msg msg--in">Hello! Ask me anything about your account.</div>
+                  <div class="msg msg--out">Show my last invoice</div>
+                  <div class="msg msg--in">Invoice #1029: $240, paid on 3 Nov ✅</div>
+                  <div class="msg msg--out">Perfect 👍</div>
+                </div>
+                <div class="chat-input"><span>Ask the assistant…</span><b></b></div>
+              </div>
+            </div>
+            <figcaption><b>AI Support App</b><span>LLM chat with RAG knowledge</span></figcaption>
+          </figure>
+        </div>
+
+        <ul class="feature-row reveal">
+          <li><b>iOS &amp; Android</b><span>One codebase, both stores</span></li>
+          <li><b>Secure APIs</b><span>Token auth, roles, encryption</span></li>
+          <li><b>Real-time</b><span>Live tracking &amp; notifications</span></li>
+          <li><b>Fast UI</b><span>Smooth 60fps interactions</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section section--alt" id="experience">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <p class="kicker"><span>04</span> Experience</p>
+          <h2>Where I've delivered.</h2>
+        </div>
+        <ol class="timeline" id="timeline">
+          <li class="tl reveal">
+            <div class="tl__when">Freelance</div>
+            <div class="tl__card spotlight">
+              <h3>Full-Stack &amp; Mobile Developer <span>SSK Transport</span></h3>
+              <ul>
+                <li>Built multiple web and mobile applications for a transport company: trips, fleet, records and reporting.</li>
+                <li>Secure Laravel and Node.js back ends, React dashboards and a React Native mobile app, with authentication and role-based access.</li>
+                <li>Designed the databases and the admin dashboards that give management a live view of operations.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <div class="tl__when">Freelance</div>
+            <div class="tl__card spotlight">
+              <h3>Full-Stack Developer <span>saaeda.com</span></h3>
+              <ul>
+                <li>Built and shipped multiple applications for the saaeda.com platform, from data model to production.</li>
+                <li>Implemented APIs, admin panels and secure user management, with a focus on speed and maintainability.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <div class="tl__when">Ongoing</div>
+            <div class="tl__card spotlight">
+              <h3>Salesforce Developer &amp; Senior Data Analyst</h3>
+              <ul>
+                <li>Salesforce customisation with Apex, Lightning Web Components, Flows and validation logic to automate sales and service.</li>
+                <li>Leading Tableau and Power BI reporting: data modelling, SQL, DAX and executive dashboards.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <div class="tl__when">Jun – Aug 2025</div>
+            <div class="tl__card spotlight">
+              <h3>Full-Stack AI Developer <span>Ovanya Company</span></h3>
+              <ul>
+                <li>Architected and deployed a production AI customer-support platform with context-aware LLM responses.</li>
+                <li>Built a Gemini chatbot that resolves <strong>85%+</strong> of queries, with RAG over company docs to reduce hallucinations.</li>
+                <li>Built a Node.js back end (authentication, RBAC, payments, history) and React admin and analytics dashboards.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <div class="tl__when">2024 – 2025</div>
+            <div class="tl__card spotlight">
+              <h3>Network, Systems &amp; IT Support <span>Freelance</span></h3>
+              <ul>
+                <li>Configured, monitored and troubleshot network and system infrastructure (Cisco certified).</li>
+                <li>Managed digital records, documentation, reporting systems and admin workflows.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <p class="kicker"><span>05</span> Selected work</p>
+          <h2>Things I've built.</h2>
+        </div>
+        <div class="filters reveal" role="group" aria-label="Filter projects">
+          <button type="button" class="filter is-on" data-filter="all">All</button>
+          <button type="button" class="filter" data-filter="client">Client</button>
+          <button type="button" class="filter" data-filter="mobile">Mobile</button>
+          <button type="button" class="filter" data-filter="ai">AI</button>
+          <button type="button" class="filter" data-filter="data">Data</button>
+        </div>
+        <div class="projects" id="projectGrid">
+          <article class="project project--big spotlight tilt reveal" data-cat="client mobile">
+            <div class="project__art art--transport" aria-hidden="true"><span></span><span></span><span></span></div>
+            <p class="project__tag">Client · Web + Mobile</p>
+            <h3>SSK Transport Platform</h3>
+            <p>A suite of web and mobile apps for transport operations: trips, fleet, records and reporting, with secure logins, role permissions and management dashboards.</p>
+            <ul class="tags"><li>Laravel</li><li>React</li><li>React Native</li><li>MySQL</li></ul>
+          </article>
+          <article class="project project--big spotlight tilt reveal" data-cat="client">
+            <div class="project__art art--web" aria-hidden="true"><span></span><span></span><span></span></div>
+            <p class="project__tag">Client · Web platform</p>
+            <h3>saaeda.com Applications</h3>
+            <p>Multiple production applications for saaeda.com: APIs, admin panels and user management built for reliability and growth.</p>
+            <ul class="tags"><li>Laravel</li><li>React</li><li>REST APIs</li></ul>
+            <a class="project__link" href="https://saaeda.com" target="_blank" rel="noopener noreferrer">Visit saaeda.com <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="project spotlight tilt reveal" data-cat="ai mobile">
+            <p class="project__tag">AI · Production</p>
+            <h3>AI Customer Support Platform</h3>
+            <p>LLM chatbot with RAG, a Node.js back end with RBAC and payments, and React analytics dashboards.</p>
+            <ul class="tags"><li>Gemini</li><li>RAG</li><li>Node.js</li></ul>
+          </article>
+          <article class="project spotlight tilt reveal" data-cat="ai">
+            <p class="project__tag">AI · RAG</p>
+            <h3>Document Intelligence System</h3>
+            <p>LangChain and ChromaDB RAG pipeline with multi-LLM fallback and FastAPI. 90%+ retrieval accuracy.</p>
+            <ul class="tags"><li>LangChain</li><li>FastAPI</li></ul>
+          </article>
+          <article class="project spotlight tilt reveal" data-cat="ai">
+            <p class="project__tag">AI · Agents</p>
+            <h3>Multi-Agent LLM Orchestration</h3>
+            <p>Research, analysis and writing agents with tool calling, memory and an evaluation framework.</p>
+            <ul class="tags"><li>LangChain</li><li>Python</li></ul>
+          </article>
+          <article class="project spotlight tilt reveal" data-cat="ai data">
+            <p class="project__tag">Search</p>
+            <h3>Hybrid Semantic Search</h3>
+            <p>Dense and sparse retrieval with cross-encoder reranking. 100K+ documents, sub-second queries.</p>
+            <ul class="tags"><li>FAISS</li><li>Transformers</li></ul>
+          </article>
+          <article class="project spotlight tilt reveal" data-cat="data">
+            <p class="project__tag">Data &amp; BI</p>
+            <h3>Executive BI Dashboards</h3>
+            <p>Tableau and Power BI dashboards with modelled data, DAX measures and drill-downs into KPIs.</p>
+            <ul class="tags"><li>Tableau</li><li>Power BI</li><li>SQL</li></ul>
+          </article>
+          <article class="project spotlight tilt reveal" data-cat="ai data">
+            <p class="project__tag">Machine learning</p>
+            <h3>Prediction &amp; Vision APIs</h3>
+            <p>Diabetes-progression SVR model and MNIST digit recogniser (97%+), served as REST APIs.</p>
+            <ul class="tags"><li>scikit-learn</li><li>FastAPI</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section section--alt" id="skills">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <p class="kicker"><span>06</span> Toolbox</p>
+          <h2>Skills &amp; technologies.</h2>
+        </div>
+        <div class="skills">
+          <div class="skill-group reveal"><h3>Back end</h3><ul class="tags"><li>Laravel</li><li>PHP</li><li>Node.js</li><li>Express</li><li>Python</li><li>FastAPI</li><li>REST</li></ul></div>
+          <div class="skill-group reveal"><h3>Front end</h3><ul class="tags"><li>React</li><li>JavaScript</li><li>TypeScript</li><li>HTML/CSS</li><li>Dashboards</li></ul></div>
+          <div class="skill-group reveal"><h3>Mobile</h3><ul class="tags"><li>React Native</li><li>iOS</li><li>Android</li><li>Push notifications</li></ul></div>
+          <div class="skill-group reveal"><h3>Salesforce</h3><ul class="tags"><li>Apex</li><li>Triggers</li><li>LWC</li><li>Flows</li><li>SOQL</li></ul></div>
+          <div class="skill-group reveal"><h3>Data &amp; BI</h3><ul class="tags"><li>Tableau</li><li>Power BI</li><li>DAX</li><li>SQL</li><li>ETL</li><li>Pandas</li></ul></div>
+          <div class="skill-group reveal"><h3>AI / ML</h3><ul class="tags"><li>LLMs</li><li>RAG</li><li>LangChain</li><li>PyTorch</li><li>TensorFlow</li><li>scikit-learn</li></ul></div>
+          <div class="skill-group reveal"><h3>Security</h3><ul class="tags"><li>Auth &amp; RBAC</li><li>OWASP</li><li>Input validation</li><li>HTTPS/HSTS</li></ul></div>
+          <div class="skill-group reveal"><h3>DevOps &amp; Network</h3><ul class="tags"><li>Docker</li><li>Git</li><li>CI/CD</li><li>Cisco networking</li></ul></div>
+        </div>
+
+        <div class="edu">
+          <article class="edu__item reveal"><small>Degree</small><h3>B.Sc. Software Engineering</h3><p>Koya University · Kurdistan Region</p></article>
+          <article class="edu__item reveal"><small>Certificate</small><h3>Machine Learning Specialization</h3><p>Coursera · Stanford University</p></article>
+          <article class="edu__item reveal"><small>Certificate</small><h3>Deep Learning Specialization</h3><p>Coursera · DeepLearning.AI</p></article>
+          <article class="edu__item reveal"><small>Certificate</small><h3>Cisco Networking</h3><p>Cisco Certified</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section contact" id="contact">
+      <div class="contact__bg" aria-hidden="true"><div class="blob blob--1"></div><div class="blob blob--2"></div></div>
+      <div class="wrap contact__inner">
+        <p class="kicker kicker--center reveal"><span>07</span> Contact</p>
+        <h2 class="contact__title reveal">Let's build something <span class="gradient-text">great together.</span></h2>
+        <p class="lead reveal">Freelance projects, full-time roles or remote work. I usually reply within 24 hours.</p>
+        <div class="contact__grid reveal">
+          <a class="contact-card spotlight" href="mailto:sarmand00369777@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <small>Email</small><b>sarmand00369777@gmail.com</b>
+          </a>
+          <a class="contact-card spotlight" href="https://wa.me/9647504700041" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.9 7L4 20l1.1-4A8 8 0 1 1 20 12z"/><path d="M9 9.5c.5 2 2 3.5 4 4l1-1 2 1c-.3 1-1 1.5-2 1.5-3 0-6-3-6-6 0-1 .5-1.7 1.5-2l1 2z"/></svg>
+            <small>WhatsApp</small><b>+964 750 470 0041</b>
+          </a>
+          <a class="contact-card spotlight" href="tel:+9647504700041">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+            <small>Phone</small><b>Call me</b>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <a href="#top" class="brand"><span class="brand__mark">SF</span><span class="brand__name">Sarmand<b>.</b></span></a>
+      <p>© <span id="year">2026</span> Sarmand Farhad. Designed &amp; built with care.</p>
+      <a href="#top" class="to-top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>
