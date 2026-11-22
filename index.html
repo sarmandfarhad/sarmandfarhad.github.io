@@ -31,6 +31,8 @@
 
   <div class="progress" id="progress" aria-hidden="true"></div>
   <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"><span></span></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
 
   <header class="nav" id="top">
     <div class="nav__inner">
@@ -151,6 +153,56 @@
         <div class="about__head reveal">
           <p class="kicker"><span>01</span> About me</p>
           <h2>I turn business problems into <em class="gradient-text">secure, beautiful software.</em></h2>
+
+          <!-- AI robot illustration -->
+          <figure class="ill ill--robot" aria-hidden="true">
+            <svg viewBox="0 0 420 400" role="presentation">
+              <defs>
+                <linearGradient id="gA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+                <radialGradient id="gCore"><stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#22d3ee"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+                <radialGradient id="gHalo"><stop offset="0" stop-color="#7c5cff" stop-opacity=".45"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+              </defs>
+              <circle cx="210" cy="210" r="190" fill="url(#gHalo)"/>
+              <!-- neural network -->
+              <g class="net">
+                <path class="net__line" d="M40 90 L110 150 M40 90 L95 40 M380 110 L310 150 M380 110 L340 40 M30 300 L120 280 M390 300 L300 280 M95 40 L170 70 M340 40 L250 70"/>
+                <circle class="net__node" cx="40" cy="90" r="6"/><circle class="net__node n2" cx="95" cy="40" r="5"/>
+                <circle class="net__node n3" cx="380" cy="110" r="6"/><circle class="net__node n4" cx="340" cy="40" r="5"/>
+                <circle class="net__node n2" cx="30" cy="300" r="5"/><circle class="net__node n3" cx="390" cy="300" r="6"/>
+              </g>
+              <g class="bot">
+                <!-- antenna -->
+                <line class="bot__stroke" x1="210" y1="92" x2="210" y2="58"/>
+                <circle class="bot__antenna" cx="210" cy="50" r="10" fill="url(#gA)"/>
+                <!-- ears -->
+                <rect class="bot__part" x="112" y="140" width="22" height="52" rx="10"/>
+                <rect class="bot__part" x="286" y="140" width="22" height="52" rx="10"/>
+                <!-- head -->
+                <rect class="bot__shell" x="128" y="92" width="164" height="146" rx="44" stroke="url(#gA)"/>
+                <rect class="bot__visor" x="148" y="122" width="124" height="70" rx="32"/>
+                <g class="bot__eyes">
+                  <ellipse class="bot__eye" cx="185" cy="157" rx="12" ry="14"/>
+                  <ellipse class="bot__eye" cx="235" cy="157" rx="12" ry="14"/>
+                </g>
+                <g class="bot__mouth">
+                  <rect x="186" y="208" width="6" height="12" rx="3"/><rect x="197" y="208" width="6" height="12" rx="3"/>
+                  <rect x="208" y="208" width="6" height="12" rx="3"/><rect x="219" y="208" width="6" height="12" rx="3"/><rect x="230" y="208" width="6" height="12" rx="3"/>
+                </g>
+                <!-- neck + body -->
+                <rect class="bot__part" x="192" y="238" width="36" height="16" rx="6"/>
+                <rect class="bot__shell" x="146" y="252" width="128" height="104" rx="34" stroke="url(#gA)"/>
+                <circle class="bot__core" cx="210" cy="300" r="26" fill="url(#gCore)"/>
+                <circle class="bot__ring" cx="210" cy="300" r="18"/>
+                <!-- arms -->
+                <path class="bot__arm" d="M146 280 Q 110 290 104 330"/>
+                <g class="bot__wave"><path class="bot__arm" d="M274 280 Q 318 262 324 222"/><circle cx="325" cy="214" r="11" fill="url(#gA)"/></g>
+                <circle cx="104" cy="338" r="11" fill="url(#gA)"/>
+              </g>
+              <!-- floating labels -->
+              <g class="ill-tag t1"><rect x="18" y="170" width="70" height="30" rx="10"/><text x="53" y="190">LLM</text></g>
+              <g class="ill-tag t2"><rect x="334" y="176" width="70" height="30" rx="10"/><text x="369" y="196">RAG</text></g>
+            </svg>
+          </figure>
         </div>
         <div class="about__body">
           <p class="reveal">I'm a Software Engineer from Koya University who works across the whole product: <strong>web and mobile apps</strong>, <strong>Salesforce CRM</strong>, <strong>business intelligence</strong> and <strong>applied AI</strong>. I can take an idea from the database schema to the app on your phone to the dashboard your managers read every morning.</p>
@@ -430,9 +482,47 @@
     <!-- ================= SKILLS ================= -->
     <section class="section section--alt" id="skills">
       <div class="wrap">
-        <div class="section__head reveal">
-          <p class="kicker"><span>06</span> Toolbox</p>
-          <h2>Skills &amp; technologies.</h2>
+        <div class="split-head">
+          <div class="section__head reveal">
+            <p class="kicker"><span>06</span> Toolbox</p>
+            <h2>Skills &amp; technologies.</h2>
+            <p class="lead">From Laravel APIs to React Native apps, Salesforce, Power BI and AI, here is the toolbox I use to ship real products.</p>
+          </div>
+
+          <!-- Coding illustration -->
+          <figure class="ill ill--code reveal" aria-hidden="true">
+            <svg viewBox="0 0 520 360" role="presentation">
+              <defs>
+                <linearGradient id="gB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+                <radialGradient id="gHalo2"><stop offset="0" stop-color="#22d3ee" stop-opacity=".28"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+              </defs>
+              <ellipse cx="260" cy="190" rx="250" ry="170" fill="url(#gHalo2)"/>
+              <!-- laptop -->
+              <rect class="lap__lid" x="90" y="40" width="340" height="226" rx="16" stroke="url(#gB)"/>
+              <rect class="lap__screen" x="104" y="54" width="312" height="198" rx="8"/>
+              <g class="lap__bar"><circle cx="120" cy="68" r="4" fill="#f87171"/><circle cx="134" cy="68" r="4" fill="#fbbf24"/><circle cx="148" cy="68" r="4" fill="#34d399"/></g>
+              <rect class="lap__side" x="104" y="80" width="56" height="172"/>
+              <g class="lap__files"><rect x="114" y="92" width="36" height="6" rx="3"/><rect x="114" y="106" width="30" height="6" rx="3"/><rect x="114" y="120" width="38" height="6" rx="3"/><rect x="114" y="134" width="26" height="6" rx="3"/></g>
+              <g class="code-lines">
+                <rect class="cl c1 k" x="174" y="92" width="60" height="8" rx="4"/><rect class="cl c1 s" x="240" y="92" width="90" height="8" rx="4"/>
+                <rect class="cl c2 p" x="190" y="110" width="80" height="8" rx="4"/><rect class="cl c2 v" x="276" y="110" width="50" height="8" rx="4"/>
+                <rect class="cl c3 v" x="190" y="128" width="40" height="8" rx="4"/><rect class="cl c3 s" x="236" y="128" width="110" height="8" rx="4"/>
+                <rect class="cl c4 p" x="206" y="146" width="70" height="8" rx="4"/><rect class="cl c4 k" x="282" y="146" width="44" height="8" rx="4"/>
+                <rect class="cl c5 s" x="206" y="164" width="120" height="8" rx="4"/>
+                <rect class="cl c6 v" x="190" y="182" width="56" height="8" rx="4"/><rect class="cl c6 p" x="252" y="182" width="64" height="8" rx="4"/>
+                <rect class="cl c7 k" x="174" y="200" width="30" height="8" rx="4"/>
+                <rect class="cl c8 p" x="174" y="218" width="96" height="8" rx="4"/>
+              </g>
+              <rect class="caret-svg" x="276" y="216" width="3" height="12" rx="1.5"/>
+              <path class="lap__base" d="M50 270 H470 L452 296 Q448 302 440 302 H80 Q72 302 68 296 Z"/>
+              <rect class="lap__notch" x="226" y="270" width="68" height="8" rx="4"/>
+              <!-- floating bits -->
+              <g class="bubble b1"><rect x="10" y="60" width="74" height="46" rx="14"/><text x="47" y="90">&lt;/&gt;</text></g>
+              <g class="bubble b2"><rect x="438" y="40" width="74" height="46" rx="14"/><text x="475" y="70">{ }</text></g>
+              <g class="term"><rect x="370" y="196" width="140" height="62" rx="12"/><text class="term__t" x="384" y="222">$ npm run build</text><text class="term__ok" x="384" y="244">✓ deployed</text></g>
+              <g class="gear" transform="translate(52 220)"><g class="gear__spin"><circle r="18"/><circle class="gear__hole" r="7"/><path d="M0 -26 V-18 M0 18 V26 M-26 0 H-18 M18 0 H26 M-18 -18 L-13 -13 M13 13 L18 18 M-18 18 L-13 13 M13 -13 L18 -18"/></g></g>
+            </svg>
+          </figure>
         </div>
         <div class="skills">
           <div class="skill-group reveal"><h3>Back end</h3><ul class="tags"><li>Laravel</li><li>PHP</li><li>Node.js</li><li>Express</li><li>Python</li><li>FastAPI</li><li>REST</li></ul></div>

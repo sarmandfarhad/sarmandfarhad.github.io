@@ -182,10 +182,26 @@
   // Cursor glow
   var glow = $('#cursorGlow');
   var gx = innerWidth / 2, gy = innerHeight / 2, cx = gx, cy = gy;
-  window.addEventListener('pointermove', function (e) { gx = e.clientX; gy = e.clientY; }, { passive: true });
+  var dot = $('#cursorDot');
+  var ring = $('#cursorRing');
+  var rx = gx, ry = gy;
+  var hoverSel = 'a, button, .filter, .spotlight, .tilt, .tags li';
+  window.addEventListener('pointermove', function (e) {
+    gx = e.clientX; gy = e.clientY;
+    body.classList.remove('cursor-out');
+    if (dot) dot.style.transform = 'translate(' + gx + 'px,' + gy + 'px)';
+  }, { passive: true });
+  document.addEventListener('pointerover', function (e) {
+    if (ring) ring.classList.toggle('is-hover', !!(e.target.closest && e.target.closest(hoverSel)));
+  });
+  document.addEventListener('pointerdown', function () { if (ring) ring.classList.add('is-down'); });
+  document.addEventListener('pointerup', function () { if (ring) ring.classList.remove('is-down'); });
+  document.documentElement.addEventListener('mouseleave', function () { body.classList.add('cursor-out'); });
   (function loop() {
     cx += (gx - cx) * 0.12; cy += (gy - cy) * 0.12;
+    rx += (gx - rx) * 0.22; ry += (gy - ry) * 0.22;
     if (glow) glow.style.transform = 'translate(' + cx + 'px,' + cy + 'px)';
+    if (ring) ring.style.transform = 'translate(' + rx + 'px,' + ry + 'px)';
     window.requestAnimationFrame(loop);
   })();
 
