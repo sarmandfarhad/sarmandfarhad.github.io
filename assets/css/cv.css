@@ -1,0 +1,95 @@
+/* CV — print-first, also readable on screen */
+:root {
+  --ink: #111827;
+  --muted: #4b5563;
+  --line: #e5e7eb;
+  --accent: #5b3df5;
+  --accent-2: #0891b2;
+  --bg: #eef0f6;
+  --paper: #ffffff;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  font-size: 10pt; line-height: 1.5; -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--accent); }
+h1, h2, h3, p { margin: 0; }
+strong { font-weight: 650; }
+
+.screen-bar {
+  position: sticky; top: 0; z-index: 2; display: flex; justify-content: space-between; gap: 12px;
+  max-width: 210mm; margin: 0 auto; padding: 14px 16px; font-weight: 600; font-size: 14px;
+}
+.screen-bar .dl { background: var(--accent); color: #fff; padding: 8px 16px; border-radius: 10px; }
+.screen-bar .dl:hover { color: #fff; opacity: .9; }
+
+.cv {
+  width: 100%; max-width: 210mm; margin: 0 auto 40px; background: var(--paper);
+  padding: 15mm 15mm 13mm; box-shadow: 0 20px 60px -20px rgba(17, 24, 39, .25); border-radius: 6px;
+  border-top: 5px solid var(--accent);
+}
+@media (max-width: 640px) { .cv { padding: 22px 16px; border-radius: 0; } }
+
+.cv-head { display: grid; gap: 10px; padding-bottom: 12px; border-bottom: 1px solid var(--line); margin-bottom: 4px; }
+@media (min-width: 640px) { .cv-head { grid-template-columns: 1fr auto; align-items: end; gap: 24px; } }
+h1 { font-size: 26pt; font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; }
+.role { margin-top: 6px; font-size: 11.5pt; font-weight: 650; color: var(--accent); }
+.role span { color: #9ca3af; margin: 0 3px; }
+@media (min-width: 640px) { .role { white-space: nowrap; } }
+.contact { list-style: none; margin: 0; padding: 0; font-size: 8.8pt; color: var(--muted); display: grid; gap: 1px; }
+@media (min-width: 640px) { .contact { text-align: right; } }
+.contact a { color: var(--ink); font-weight: 500; }
+
+section { margin-top: 11px; }
+h2 {
+  font-size: 9pt; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--accent);
+  display: flex; align-items: center; gap: 10px; margin-bottom: 6px;
+}
+h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+h2.mt { margin-top: 10px; }
+.summary { color: #1f2937; text-align: justify; hyphens: auto; }
+
+.skills { margin: 0; display: grid; gap: 3px; }
+.skills div { display: grid; grid-template-columns: 26mm 1fr; gap: 10px; }
+@media (max-width: 640px) { .skills div { grid-template-columns: 1fr; gap: 0; margin-bottom: 4px; } }
+.skills dt { font-weight: 700; color: var(--ink); }
+.skills dd { margin: 0; color: #374151; }
+
+.job { margin-bottom: 8px; break-inside: avoid; }
+.job:last-child { margin-bottom: 0; }
+.job header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.job h3 { font-size: 10.5pt; font-weight: 700; }
+.when { font-size: 8.8pt; font-weight: 600; color: var(--accent-2); white-space: nowrap; }
+.org { font-weight: 600; color: var(--muted); font-size: 9.4pt; }
+.job ul, .plain { margin: 3px 0 0; padding-left: 15px; }
+.job li { margin-bottom: 1px; color: #1f2937; }
+.job li::marker, .plain li::marker { color: var(--accent); }
+.plain { padding-left: 15px; }
+
+.projects { display: grid; gap: 6px 18px; }
+@media (min-width: 640px) { .projects { grid-template-columns: 1fr 1fr; } }
+.projects article { break-inside: avoid; }
+.projects h3 { font-size: 9.8pt; font-weight: 700; }
+.projects p { color: #374151; font-size: 9.2pt; }
+
+.two-col { display: grid; gap: 10px 24px; }
+@media (min-width: 640px) { .two-col { grid-template-columns: 1fr 1fr; } }
+.edu { margin-bottom: 2px; }
+.muted { color: var(--muted); font-size: 9pt; }
+
+@page { size: A4; margin: 0; }
+@media print {
+  body { background: #fff; }
+  .screen-bar { display: none; }
+  .cv { box-shadow: none; border-radius: 0; margin: 0; max-width: none; width: 210mm; padding: 13mm 14mm 11mm; }
+  .cv-head { grid-template-columns: 1fr auto; align-items: end; }
+  .contact { text-align: right; }
+  .skills div { grid-template-columns: 26mm 1fr; }
+  .projects, .two-col { grid-template-columns: 1fr 1fr; }
+  a[href^="http"], a[href^="mailto"], a[href^="tel"] { color: inherit; }
+}

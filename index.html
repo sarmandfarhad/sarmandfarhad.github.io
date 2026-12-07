@@ -5,20 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; img-src 'self' data:; font-src 'self' https://fonts.gstatic.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>Sarmand Farhad — Software Engineer</title>
-  <meta name="description" content="Sarmand Farhad — Full-Stack & Mobile App Developer (Laravel, React, React Native, Node.js, Python), Salesforce Developer, Senior Data Analyst (Tableau & Power BI) and AI engineer in Erbil, Kurdistan Region, Iraq.">
+  <title>Sarmand Farhad — Backend Engineer (PHP &amp; Laravel)</title>
+  <meta name="description" content="Sarmand Farhad — Backend Engineer specialising in PHP &amp; Laravel: secure REST APIs, clean architecture, optimised MySQL/PostgreSQL and tested code (PHPUnit, Pest). Full-stack with React, React Native and LLM/AI.">
   <meta name="author" content="Sarmand Farhad">
   <meta name="theme-color" content="#07090f">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Sarmand Farhad — Software Engineer">
-  <meta property="og:description" content="Full-Stack · Mobile Apps · Salesforce · Tableau & Power BI · AI/LLM systems.">
+  <meta property="og:title" content="Sarmand Farhad — Backend Engineer (PHP &amp; Laravel)">
+  <meta property="og:description" content="Backend Engineer (PHP &amp; Laravel) · REST APIs · Databases · Testing · React · React Native · LLM/AI.">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="assets/css/style.css?v=3">
-  <script src="assets/js/theme.js?v=3"></script>
-  <script src="assets/js/main.js?v=3" defer></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=4">
+  <script src="assets/js/theme.js?v=4"></script>
+  <script src="assets/js/main.js?v=4" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -43,7 +43,7 @@
       <nav class="nav__links" id="navLinks" aria-label="Primary">
         <a href="#about">About</a>
         <a href="#expertise">Services</a>
-        <a href="#mobile">Mobile</a>
+        <a href="#backend">Backend</a>
         <a href="#experience">Experience</a>
         <a href="#projects">Work</a>
         <a href="#contact">Contact</a>
@@ -71,24 +71,24 @@
 
       <div class="wrap hero__grid">
         <div class="hero__copy">
-          <p class="badge in" data-in="1"><span class="pulse" aria-hidden="true"></span> Available for freelance &amp; full-time roles</p>
+          <p class="badge in" data-in="1"><span class="pulse" aria-hidden="true"></span> Open to Laravel backend &amp; full-stack roles</p>
           <h1 class="hero__title">
             <span class="line"><span class="word in" data-in="2">Hi, I'm</span></span>
             <span class="line"><span class="word in gradient-text" data-in="3">Sarmand Farhad</span></span>
           </h1>
           <p class="hero__role in" data-in="4">
             <span class="hero__role-pre">I build as a</span>
-            <span class="typed" id="typed" aria-live="polite">Full-Stack Engineer</span><span class="caret" aria-hidden="true"></span>
+            <span class="typed" id="typed" aria-live="polite">Laravel Backend Engineer</span><span class="caret" aria-hidden="true"></span>
           </p>
-          <p class="lead in" data-in="5">Web &amp; mobile apps with Laravel, React, React Native, Node.js and Python. Salesforce Developer and Senior Data Analyst on Tableau &amp; Power BI. I've shipped production apps for <strong>SSK Transport</strong> and <strong>saaeda.com</strong>.</p>
+          <p class="lead in" data-in="5">Backend engineer specialising in <strong>PHP &amp; Laravel</strong>: secure REST APIs, clean architecture, optimised databases and tested code. Full-stack across React web and React Native mobile, plus LLM/AI features. I built <strong>saaeda.com</strong> end to end and shipped production apps for <strong>SSK Transport</strong>.</p>
           <div class="hero__cta in" data-in="6">
             <a class="btn btn--primary magnetic" href="#projects">
               <span>See my work</span>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
-            <a class="btn btn--ghost magnetic" href="assets/Sarmand-Farhad-CV.pdf" download>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
-              <span>Download CV</span>
+            <a class="btn btn--ghost magnetic" href="cv.html">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg>
+              <span>View CV</span>
             </a>
           </div>
           <ul class="hero__meta in" data-in="7">
@@ -97,36 +97,43 @@
           </ul>
         </div>
 
-        <!-- Hero device -->
-        <div class="hero__visual in" data-in="4" aria-hidden="true">
+        <!-- Hero code editor -->
+        <div class="hero__visual hero__visual--code in" data-in="4" aria-hidden="true">
           <div class="orbit orbit--1"><span class="chip">Laravel</span></div>
-          <div class="orbit orbit--2"><span class="chip">React Native</span></div>
-          <div class="orbit orbit--3"><span class="chip">Salesforce</span></div>
-          <div class="orbit orbit--4"><span class="chip">Power BI</span></div>
+          <div class="orbit orbit--2"><span class="chip">PHP 8</span></div>
+          <div class="orbit orbit--3"><span class="chip">MySQL</span></div>
+          <div class="orbit orbit--4"><span class="chip">Redis</span></div>
 
-          <div class="phone phone--hero float">
-            <div class="phone__notch"></div>
-            <div class="phone__screen screen-chat">
-              <div class="app-bar"><span class="app-dot"></span><b>AI Support</b><em>online</em></div>
-              <div class="chat" id="heroChat">
-                <div class="msg msg--in">Hi! How can I help you today?</div>
-                <div class="msg msg--out">Where is my shipment #4821?</div>
-                <div class="msg msg--in">It left Erbil at 09:40 and arrives in 2 hours 🚚</div>
-                <div class="msg msg--out">Great, thanks!</div>
-                <div class="msg msg--in typing"><i></i><i></i><i></i></div>
-              </div>
-              <div class="chat-input"><span>Type a message…</span><b></b></div>
-            </div>
+          <div class="editor float">
+            <div class="editor__bar"><i></i><i></i><i></i><span class="editor__tab">OrderController.php</span></div>
+            <pre class="editor__code editor__code--anim"><code><span class="ln"><span class="t-k">final</span> <span class="t-k">class</span> <span class="t-n">OrderController</span> <span class="t-k">extends</span> <span class="t-n">Controller</span></span>
+<span class="ln">{</span>
+<span class="ln">    <span class="t-k">public</span> <span class="t-k">function</span> <span class="t-f">__construct</span>(</span>
+<span class="ln">        <span class="t-k">private</span> <span class="t-k">readonly</span> <span class="t-n">CreateOrder</span> <span class="t-v">$createOrder</span>,</span>
+<span class="ln">    ) {}</span>
+<span class="ln"> </span>
+<span class="ln">    <span class="t-k">public</span> <span class="t-k">function</span> <span class="t-f">store</span>(<span class="t-n">StoreOrderRequest</span> <span class="t-v">$request</span>): <span class="t-n">OrderResource</span></span>
+<span class="ln">    {</span>
+<span class="ln">        <span class="t-v">$this</span>-&gt;<span class="t-f">authorize</span>(<span class="t-s">'create'</span>, <span class="t-n">Order</span>::<span class="t-k">class</span>);</span>
+<span class="ln"> </span>
+<span class="ln">        <span class="t-v">$order</span> = <span class="t-v">$this</span>-&gt;createOrder-&gt;<span class="t-f">handle</span>(</span>
+<span class="ln">            <span class="t-n">OrderData</span>::<span class="t-f">fromRequest</span>(<span class="t-v">$request</span>)</span>
+<span class="ln">        );</span>
+<span class="ln"> </span>
+<span class="ln">        <span class="t-k">return</span> <span class="t-n">OrderResource</span>::<span class="t-f">make</span>(<span class="t-v">$order</span>);</span>
+<span class="ln">    }</span>
+<span class="ln">}</span>
+</code></pre>
           </div>
 
-          <div class="float-card float-card--a float">
-            <small>Chatbot resolution</small>
-            <strong><span class="count" data-to="85">0</span>%+</strong>
-            <div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="float-card float-card--api float">
+            <small>POST /api/v1/orders</small>
+            <strong class="ok">201 Created</strong>
+            <code class="json">{ "data": { "id": 1042, "status": "pending" } }</code>
           </div>
-          <div class="float-card float-card--b float">
-            <small>RAG accuracy</small>
-            <strong><span class="count" data-to="90">0</span>%+</strong>
+          <div class="float-card float-card--test float">
+            <small>Pest · Feature tests</small>
+            <strong>Passing ✓</strong>
             <div class="ring"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15"/><circle class="ring__val" cx="18" cy="18" r="15"/></svg></div>
           </div>
         </div>
@@ -139,10 +146,10 @@
     <div class="marquee" aria-label="Technologies">
       <div class="marquee__track">
         <ul>
-          <li>Laravel</li><li>PHP</li><li>React</li><li>React Native</li><li>Node.js</li><li>Python</li><li>FastAPI</li><li>Salesforce</li><li>Apex</li><li>LWC</li><li>Tableau</li><li>Power BI</li><li>SQL</li><li>MySQL</li><li>LangChain</li><li>Docker</li>
+          <li>PHP 8</li><li>Laravel</li><li>REST APIs</li><li>MySQL</li><li>PostgreSQL</li><li>Redis</li><li>Queues</li><li>PHPUnit</li><li>Pest</li><li>Docker</li><li>GitHub Actions</li><li>React</li><li>React Native</li><li>Node.js</li><li>Python</li><li>LangChain</li><li>LLMs</li><li>Salesforce</li><li>Power BI</li>
         </ul>
         <ul aria-hidden="true">
-          <li>Laravel</li><li>PHP</li><li>React</li><li>React Native</li><li>Node.js</li><li>Python</li><li>FastAPI</li><li>Salesforce</li><li>Apex</li><li>LWC</li><li>Tableau</li><li>Power BI</li><li>SQL</li><li>MySQL</li><li>LangChain</li><li>Docker</li>
+          <li>PHP 8</li><li>Laravel</li><li>REST APIs</li><li>MySQL</li><li>PostgreSQL</li><li>Redis</li><li>Queues</li><li>PHPUnit</li><li>Pest</li><li>Docker</li><li>GitHub Actions</li><li>React</li><li>React Native</li><li>Node.js</li><li>Python</li><li>LangChain</li><li>LLMs</li><li>Salesforce</li><li>Power BI</li>
         </ul>
       </div>
     </div>
@@ -206,7 +213,7 @@
         </div>
         <div class="about__body">
           <p class="reveal">I'm a Software Engineer from Koya University who works across the whole product: <strong>web and mobile apps</strong>, <strong>Salesforce CRM</strong>, <strong>business intelligence</strong> and <strong>applied AI</strong>. I can take an idea from the database schema to the app on your phone to the dashboard your managers read every morning.</p>
-          <p class="reveal">As a freelancer I've built multiple applications for <strong>SSK Transport</strong> and <strong>saaeda.com</strong>. Security is built in from day one: authentication, role-based access, validated input and hardened deployments.</p>
+          <p class="reveal">As a full-stack developer I built <strong>saaeda.com</strong> from zero to launch, and multiple applications for <strong>SSK Transport</strong>. Security is built in from day one: authentication, role-based access, validated input and hardened deployments.</p>
           <div class="stats reveal">
             <div class="stat"><strong><span class="count" data-to="5">0</span></strong><small>Disciplines: web, mobile, CRM, BI, AI</small></div>
             <div class="stat"><strong><span class="count" data-to="100">0</span>K+</strong><small>Documents indexed with sub-second search</small></div>
@@ -222,44 +229,172 @@
       <div class="wrap">
         <div class="section__head reveal">
           <p class="kicker"><span>02</span> What I do</p>
-          <h2>Five disciplines. <span class="muted">One engineer.</span></h2>
+          <h2>Backend first. <span class="muted">Full-stack when needed.</span></h2>
         </div>
         <div class="services">
+          <article class="svc svc--hl spotlight reveal">
+            <div class="svc__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div>
+            <p class="svc__badge">Core focus</p>
+            <h3>Backend &amp; APIs (Laravel)</h3>
+            <p>Secure, scalable RESTful APIs in PHP &amp; Laravel with clean architecture, optimised MySQL/PostgreSQL, queues, caching and solid test coverage.</p>
+            <ul class="tags"><li>PHP 8</li><li>Laravel</li><li>REST</li><li>MySQL</li><li>Redis</li><li>Pest</li></ul>
+          </article>
           <article class="svc spotlight reveal">
-            <div class="svc__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 4l-4 16"/></svg></div>
-            <h3>Full-Stack Web</h3>
-            <p>Secure web apps with Laravel and Node.js back ends and React front ends: REST APIs, authentication, roles, payments and admin dashboards.</p>
-            <ul class="tags"><li>Laravel</li><li>React</li><li>Node.js</li><li>Python</li><li>MySQL</li></ul>
+            <div class="svc__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8M12 18v3"/></svg></div>
+            <h3>Websites &amp; Front end</h3>
+            <p>Fast, responsive websites and React dashboards that consume APIs cleanly, built with accessibility, performance and SEO in mind.</p>
+            <ul class="tags"><li>React</li><li>TypeScript</li><li>JavaScript</li><li>HTML/CSS</li><li>Blade</li></ul>
+          </article>
+          <article class="svc spotlight reveal">
+            <div class="svc__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7" width="14" height="12" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9.5 16h5"/></svg></div>
+            <h3>LLM &amp; AI Features</h3>
+            <p>AI assistants, RAG over company documents and semantic search, integrated into products through clean APIs, using OpenAI, Claude and Gemini models.</p>
+            <ul class="tags"><li>LLMs</li><li>RAG</li><li>LangChain</li><li>Vector DBs</li></ul>
           </article>
           <article class="svc spotlight reveal">
             <div class="svc__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div>
             <h3>Mobile Apps</h3>
-            <p>Cross-platform iOS and Android apps with React Native, connected to secure APIs, with smooth UI, push notifications and offline-friendly data.</p>
-            <ul class="tags"><li>React Native</li><li>iOS</li><li>Android</li><li>REST APIs</li></ul>
-          </article>
-          <article class="svc spotlight reveal">
-            <div class="svc__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4.5 4.5 0 0 1-.6-9A6 6 0 0 1 18 8.5a4.5 4.5 0 0 1-.5 9.5z"/></svg></div>
-            <h3>Salesforce Developer</h3>
-            <p>Custom CRM on Salesforce: Apex classes and triggers, Lightning Web Components, Flows, validation rules and integrations.</p>
-            <ul class="tags"><li>Apex</li><li>LWC</li><li>Flows</li><li>SOQL</li></ul>
+            <p>Cross-platform iOS and Android apps with React Native, connected to secure Laravel APIs, with real-time data and notifications.</p>
+            <ul class="tags"><li>React Native</li><li>iOS</li><li>Android</li></ul>
           </article>
           <article class="svc spotlight reveal">
             <div class="svc__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
-            <h3>Data &amp; BI (Senior)</h3>
-            <p>Decision-ready Tableau and Power BI dashboards built on solid SQL, ETL and data modelling, turning raw data into KPIs leaders act on.</p>
-            <ul class="tags"><li>Tableau</li><li>Power BI</li><li>DAX</li><li>SQL</li></ul>
+            <h3>Data &amp; BI</h3>
+            <p>SQL analytics and decision-ready Tableau and Power BI dashboards built on well-modelled data.</p>
+            <ul class="tags"><li>SQL</li><li>Tableau</li><li>Power BI</li><li>DAX</li></ul>
           </article>
           <article class="svc spotlight reveal">
-            <div class="svc__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7" width="14" height="12" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9.5 16h5"/></svg></div>
-            <h3>AI &amp; LLM</h3>
-            <p>AI assistants with RAG, semantic search and multi-agent workflows using LangChain, vector databases and OpenAI, Claude and Gemini models.</p>
-            <ul class="tags"><li>LangChain</li><li>RAG</li><li>ChromaDB</li><li>PyTorch</li></ul>
+            <div class="svc__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4.5 4.5 0 0 1-.6-9A6 6 0 0 1 18 8.5a4.5 4.5 0 0 1-.5 9.5z"/></svg></div>
+            <h3>Salesforce</h3>
+            <p>Custom CRM automation with Apex, Lightning Web Components and Flows, plus integrations with external systems.</p>
+            <ul class="tags"><li>Apex</li><li>LWC</li><li>Flows</li><li>SOQL</li></ul>
           </article>
-          <article class="svc svc--cta spotlight reveal">
-            <h3>Have a project in mind?</h3>
-            <p>From an MVP to a full enterprise system, let's talk about what you need.</p>
-            <a class="btn btn--primary magnetic" href="#contact"><span>Start a project</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BACKEND ENGINEERING ================= -->
+    <section class="section" id="backend">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <p class="kicker"><span>03</span> Backend engineering</p>
+          <h2>How I build <span class="gradient-text">Laravel back ends.</span></h2>
+          <p class="lead">Thin controllers, focused actions, validated input, optimised queries and tests for every endpoint. This is the request flow I design for.</p>
+        </div>
+
+        <div class="flow reveal" aria-label="Request lifecycle">
+          <ol class="flow__main">
+            <li class="flow__node"><b>Client</b><small>React · React Native · partner APIs</small></li>
+            <li class="flow__node"><b>Middleware</b><small>auth:sanctum · throttle · CORS</small></li>
+            <li class="flow__node"><b>Form Request</b><small>validation &amp; authorisation</small></li>
+            <li class="flow__node"><b>Controller</b><small>thin, HTTP concerns only</small></li>
+            <li class="flow__node"><b>Action / Service</b><small>business logic · DB transaction</small></li>
+            <li class="flow__node"><b>Repository</b><small>Eloquent · eager loading</small></li>
+            <li class="flow__node flow__node--db"><b>MySQL / PostgreSQL</b><small>indexes · constraints</small></li>
+          </ol>
+          <ul class="flow__side">
+            <li><span class="dot-r"></span><b>Redis cache</b><small>hot reads, tagged invalidation</small></li>
+            <li><span class="dot-y"></span><b>Queues &amp; jobs</b><small>emails, notifications, reports</small></li>
+            <li><span class="dot-v"></span><b>Events &amp; listeners</b><small>decoupled side effects</small></li>
+            <li><span class="dot-g"></span><b>API Resource</b><small>consistent JSON · 2xx / 4xx codes</small></li>
+          </ul>
+        </div>
+
+        <div class="codebox reveal">
+          <div class="codebox__tabs" role="tablist" aria-label="Laravel code examples">
+            <button type="button" role="tab" class="codebox__tab is-on" id="tab-0" aria-controls="panel-0" aria-selected="true">Routes</button>
+            <button type="button" role="tab" class="codebox__tab" id="tab-1" aria-controls="panel-1" aria-selected="false" tabindex="-1">Action · SOLID</button>
+            <button type="button" role="tab" class="codebox__tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1">Query optimisation</button>
+            <button type="button" role="tab" class="codebox__tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1">Migration · Indexes</button>
+            <button type="button" role="tab" class="codebox__tab" id="tab-4" aria-controls="panel-4" aria-selected="false" tabindex="-1">Pest tests</button>
+          </div>
+          <div class="codebox__panel" role="tabpanel" id="panel-0" aria-labelledby="tab-0">
+            <div class="editor__bar"><i></i><i></i><i></i><span class="editor__tab">routes/api.php</span></div>
+            <pre class="editor__code" tabindex="0"><code><span class="ln"><span class="t-c">// Versioned, authenticated and rate-limited API</span></span>
+<span class="ln"><span class="t-n">Route</span>::<span class="t-f">prefix</span>(<span class="t-s">'v1'</span>)</span>
+<span class="ln">    -&gt;<span class="t-f">middleware</span>([<span class="t-s">'auth:sanctum'</span>, <span class="t-s">'throttle:api'</span>])</span>
+<span class="ln">    -&gt;<span class="t-f">group</span>(<span class="t-k">function</span> () {</span>
+<span class="ln">        <span class="t-n">Route</span>::<span class="t-f">apiResource</span>(<span class="t-s">'orders'</span>, <span class="t-n">OrderController</span>::<span class="t-k">class</span>);</span>
+<span class="ln">        <span class="t-n">Route</span>::<span class="t-f">get</span>(<span class="t-s">'reports/sales'</span>, <span class="t-n">SalesReportController</span>::<span class="t-k">class</span>)</span>
+<span class="ln">            -&gt;<span class="t-f">middleware</span>(<span class="t-s">'can:view-reports'</span>);</span>
+<span class="ln">    });</span>
+</code></pre>
+          </div>
+          <div class="codebox__panel" role="tabpanel" id="panel-1" aria-labelledby="tab-1" hidden>
+            <div class="editor__bar"><i></i><i></i><i></i><span class="editor__tab">app/Actions/CreateOrder.php</span></div>
+            <pre class="editor__code" tabindex="0"><code><span class="ln"><span class="t-k">final</span> <span class="t-k">class</span> <span class="t-n">CreateOrder</span></span>
+<span class="ln">{</span>
+<span class="ln">    <span class="t-k">public</span> <span class="t-k">function</span> <span class="t-f">__construct</span>(<span class="t-k">private</span> <span class="t-n">OrderRepository</span> <span class="t-v">$orders</span>) {}</span>
+<span class="ln"> </span>
+<span class="ln">    <span class="t-k">public</span> <span class="t-k">function</span> <span class="t-f">handle</span>(<span class="t-n">OrderData</span> <span class="t-v">$data</span>): <span class="t-n">Order</span></span>
+<span class="ln">    {</span>
+<span class="ln">        <span class="t-k">return</span> <span class="t-n">DB</span>::<span class="t-f">transaction</span>(<span class="t-k">function</span> () <span class="t-k">use</span> (<span class="t-v">$data</span>) {</span>
+<span class="ln">            <span class="t-v">$order</span> = <span class="t-v">$this</span>-&gt;orders-&gt;<span class="t-f">create</span>(<span class="t-v">$data</span>);</span>
+<span class="ln"> </span>
+<span class="ln">            <span class="t-n">OrderPlaced</span>::<span class="t-f">dispatch</span>(<span class="t-v">$order</span>);   <span class="t-c">// queued listeners</span></span>
+<span class="ln">            <span class="t-n">Cache</span>::<span class="t-f">tags</span>(<span class="t-s">'orders'</span>)-&gt;<span class="t-f">flush</span>();  <span class="t-c">// Redis cache</span></span>
+<span class="ln"> </span>
+<span class="ln">            <span class="t-k">return</span> <span class="t-v">$order</span>;</span>
+<span class="ln">        });</span>
+<span class="ln">    }</span>
+<span class="ln">}</span>
+</code></pre>
+          </div>
+          <div class="codebox__panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>
+            <div class="editor__bar"><i></i><i></i><i></i><span class="editor__tab">app/Repositories/OrderRepository.php</span></div>
+            <pre class="editor__code" tabindex="0"><code><span class="ln"><span class="t-k">public</span> <span class="t-k">function</span> <span class="t-f">latestForUser</span>(<span class="t-k">int</span> <span class="t-v">$userId</span>): <span class="t-n">LengthAwarePaginator</span></span>
+<span class="ln">{</span>
+<span class="ln">    <span class="t-k">return</span> <span class="t-n">Order</span>::<span class="t-f">query</span>()</span>
+<span class="ln">        -&gt;<span class="t-f">select</span>([<span class="t-s">'id'</span>, <span class="t-s">'user_id'</span>, <span class="t-s">'status'</span>, <span class="t-s">'total'</span>, <span class="t-s">'created_at'</span>])</span>
+<span class="ln">        -&gt;<span class="t-f">with</span>([<span class="t-s">'items.product:id,name'</span>])  <span class="t-c">// eager load: no N+1</span></span>
+<span class="ln">        -&gt;<span class="t-f">where</span>(<span class="t-s">'user_id'</span>, <span class="t-v">$userId</span>)</span>
+<span class="ln">        -&gt;<span class="t-f">latest</span>()</span>
+<span class="ln">        -&gt;<span class="t-f">paginate</span>(20);</span>
+<span class="ln">}</span>
+</code></pre>
+          </div>
+          <div class="codebox__panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>
+            <div class="editor__bar"><i></i><i></i><i></i><span class="editor__tab">database/migrations/create_orders_table.php</span></div>
+            <pre class="editor__code" tabindex="0"><code><span class="ln"><span class="t-n">Schema</span>::<span class="t-f">create</span>(<span class="t-s">'orders'</span>, <span class="t-k">function</span> (<span class="t-n">Blueprint</span> <span class="t-v">$table</span>) {</span>
+<span class="ln">    <span class="t-v">$table</span>-&gt;<span class="t-f">id</span>();</span>
+<span class="ln">    <span class="t-v">$table</span>-&gt;<span class="t-f">foreignId</span>(<span class="t-s">'user_id'</span>)-&gt;<span class="t-f">constrained</span>()-&gt;<span class="t-f">cascadeOnDelete</span>();</span>
+<span class="ln">    <span class="t-v">$table</span>-&gt;<span class="t-k">string</span>(<span class="t-s">'status'</span>, 20)-&gt;<span class="t-f">default</span>(<span class="t-s">'pending'</span>);</span>
+<span class="ln">    <span class="t-v">$table</span>-&gt;<span class="t-f">decimal</span>(<span class="t-s">'total'</span>, 12, 2);</span>
+<span class="ln">    <span class="t-v">$table</span>-&gt;<span class="t-f">timestamps</span>();</span>
+<span class="ln"> </span>
+<span class="ln">    <span class="t-c">// composite index for "my orders by status" queries</span></span>
+<span class="ln">    <span class="t-v">$table</span>-&gt;<span class="t-f">index</span>([<span class="t-s">'user_id'</span>, <span class="t-s">'status'</span>, <span class="t-s">'created_at'</span>]);</span>
+<span class="ln">});</span>
+</code></pre>
+          </div>
+          <div class="codebox__panel" role="tabpanel" id="panel-4" aria-labelledby="tab-4" hidden>
+            <div class="editor__bar"><i></i><i></i><i></i><span class="editor__tab">tests/Feature/OrderTest.php</span></div>
+            <pre class="editor__code" tabindex="0"><code><span class="ln"><span class="t-f">it</span>(<span class="t-s">'creates an order for an authenticated user'</span>, <span class="t-k">function</span> () {</span>
+<span class="ln">    <span class="t-n">Event</span>::<span class="t-f">fake</span>();</span>
+<span class="ln">    <span class="t-v">$user</span> = <span class="t-n">User</span>::<span class="t-f">factory</span>()-&gt;<span class="t-f">create</span>();</span>
+<span class="ln"> </span>
+<span class="ln">    <span class="t-f">actingAs</span>(<span class="t-v">$user</span>, <span class="t-s">'sanctum'</span>)</span>
+<span class="ln">        -&gt;<span class="t-f">postJson</span>(<span class="t-s">'/api/v1/orders'</span>, [<span class="t-s">'product_id'</span> =&gt; 1, <span class="t-s">'qty'</span> =&gt; 2])</span>
+<span class="ln">        -&gt;<span class="t-f">assertCreated</span>()</span>
+<span class="ln">        -&gt;<span class="t-f">assertJsonPath</span>(<span class="t-s">'data.status'</span>, <span class="t-s">'pending'</span>);</span>
+<span class="ln"> </span>
+<span class="ln">    <span class="t-n">Event</span>::<span class="t-f">assertDispatched</span>(<span class="t-n">OrderPlaced</span>::<span class="t-k">class</span>);</span>
+<span class="ln">});</span>
+<span class="ln"> </span>
+<span class="ln"><span class="t-f">it</span>(<span class="t-s">'rejects guests'</span>, <span class="t-k">function</span> () {</span>
+<span class="ln">    <span class="t-f">postJson</span>(<span class="t-s">'/api/v1/orders'</span>)-&gt;<span class="t-f">assertUnauthorized</span>();</span>
+<span class="ln">});</span>
+</code></pre>
+          </div>
+        </div>
+
+        <div class="practices">
+          <article class="practice reveal"><h3>Clean architecture</h3><p>OOP and SOLID; Service, Action, Repository and DTO patterns; dependency injection, so code stays readable and easy to change.</p></article>
+          <article class="practice reveal"><h3>REST &amp; HTTP</h3><p>Resource routes, versioning, correct status codes, pagination, rate limiting and consistent JSON responses for front-end teams.</p></article>
+          <article class="practice reveal"><h3>Database performance</h3><p>Normalised schemas, composite indexes, EXPLAIN plans, eager loading, transactions and Redis caching.</p></article>
+          <article class="practice reveal"><h3>Testing</h3><p>PHPUnit and Pest unit, feature and integration tests with factories and fakes, run automatically in CI.</p></article>
+          <article class="practice reveal"><h3>Security</h3><p>Sanctum / OAuth2 auth, policies and gates, validated input, OWASP Top 10 defences and secrets kept out of code.</p></article>
+          <article class="practice reveal"><h3>Teamwork &amp; DevOps</h3><p>Git and GitHub pull requests with code review, Docker environments, GitHub Actions CI/CD and queue workers.</p></article>
         </div>
       </div>
     </section>
@@ -268,7 +403,7 @@
     <section class="section mobile" id="mobile">
       <div class="wrap">
         <div class="section__head section__head--center reveal">
-          <p class="kicker"><span>03</span> Mobile apps</p>
+          <p class="kicker"><span>04</span> Mobile apps</p>
           <h2>Apps that live <span class="gradient-text">in your pocket.</span></h2>
           <p class="lead">Native-feeling iOS and Android apps built with React Native, backed by secure Laravel and Node.js APIs.</p>
         </div>
@@ -349,38 +484,29 @@
     <section class="section section--alt" id="experience">
       <div class="wrap">
         <div class="section__head reveal">
-          <p class="kicker"><span>04</span> Experience</p>
+          <p class="kicker"><span>05</span> Experience</p>
           <h2>Where I've delivered.</h2>
         </div>
         <ol class="timeline" id="timeline">
           <li class="tl reveal">
             <div class="tl__when">Freelance</div>
             <div class="tl__card spotlight">
-              <h3>Full-Stack &amp; Mobile Developer <span>SSK Transport</span></h3>
+              <h3>Full-Stack Developer <span>saaeda.com · built 0 → 100%</span></h3>
               <ul>
-                <li>Built multiple web and mobile applications for a transport company: trips, fleet, records and reporting.</li>
-                <li>Secure Laravel and Node.js back ends, React dashboards and a React Native mobile app, with authentication and role-based access.</li>
-                <li>Designed the databases and the admin dashboards that give management a live view of operations.</li>
+                <li>Built saaeda.com <strong>from scratch to launch as the sole full-stack developer</strong>: requirements, architecture, database design, Laravel back end, front end and deployment.</li>
+                <li>Designed the REST APIs, admin panel and secure user management (authentication, roles &amp; permissions, validation).</li>
+                <li>Own production end to end: releases, troubleshooting, performance and new features, all managed with Git and GitHub.</li>
               </ul>
             </div>
           </li>
           <li class="tl reveal">
             <div class="tl__when">Freelance</div>
             <div class="tl__card spotlight">
-              <h3>Full-Stack Developer <span>saaeda.com</span></h3>
+              <h3>Full-Stack Developer <span>SSK Transport</span></h3>
               <ul>
-                <li>Built and shipped multiple applications for the saaeda.com platform, from data model to production.</li>
-                <li>Implemented APIs, admin panels and secure user management, with a focus on speed and maintainability.</li>
-              </ul>
-            </div>
-          </li>
-          <li class="tl reveal">
-            <div class="tl__when">Ongoing</div>
-            <div class="tl__card spotlight">
-              <h3>Salesforce Developer &amp; Senior Data Analyst</h3>
-              <ul>
-                <li>Salesforce customisation with Apex, Lightning Web Components, Flows and validation logic to automate sales and service.</li>
-                <li>Leading Tableau and Power BI reporting: data modelling, SQL, DAX and executive dashboards.</li>
+                <li>Built multiple Laravel applications for trips, fleet, operational records and management reporting.</li>
+                <li>Developed secure REST APIs consumed by a React admin dashboard and a React Native mobile app, with token auth and role-based access.</li>
+                <li>Designed the MySQL schema with migrations, foreign keys and indexes tuned for reporting; removed N+1 queries with eager loading.</li>
               </ul>
             </div>
           </li>
@@ -391,7 +517,17 @@
               <ul>
                 <li>Architected and deployed a production AI customer-support platform with context-aware LLM responses.</li>
                 <li>Built a Gemini chatbot that resolves <strong>85%+</strong> of queries, with RAG over company docs to reduce hallucinations.</li>
-                <li>Built a Node.js back end (authentication, RBAC, payments, history) and React admin and analytics dashboards.</li>
+                <li>Built the Node.js back end (authentication, RBAC, payments, history) and React admin and analytics dashboards.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <div class="tl__when">Freelance</div>
+            <div class="tl__card spotlight">
+              <h3>Salesforce Developer &amp; Senior Data Analyst</h3>
+              <ul>
+                <li>Salesforce automation with Apex, Lightning Web Components, Flows and validation logic.</li>
+                <li>Tableau and Power BI dashboards on modelled SQL data, with DAX measures for executive reporting.</li>
               </ul>
             </div>
           </li>
@@ -401,7 +537,6 @@
               <h3>Network, Systems &amp; IT Support <span>Freelance</span></h3>
               <ul>
                 <li>Configured, monitored and troubleshot network and system infrastructure (Cisco certified).</li>
-                <li>Managed digital records, documentation, reporting systems and admin workflows.</li>
               </ul>
             </div>
           </li>
@@ -413,39 +548,40 @@
     <section class="section" id="projects">
       <div class="wrap">
         <div class="section__head reveal">
-          <p class="kicker"><span>05</span> Selected work</p>
+          <p class="kicker"><span>06</span> Selected work</p>
           <h2>Things I've built.</h2>
         </div>
         <div class="filters reveal" role="group" aria-label="Filter projects">
           <button type="button" class="filter is-on" data-filter="all">All</button>
-          <button type="button" class="filter" data-filter="client">Client</button>
+          <button type="button" class="filter" data-filter="backend">Backend</button>
+          <button type="button" class="filter" data-filter="web">Web</button>
           <button type="button" class="filter" data-filter="mobile">Mobile</button>
           <button type="button" class="filter" data-filter="ai">AI</button>
           <button type="button" class="filter" data-filter="data">Data</button>
         </div>
         <div class="projects" id="projectGrid">
-          <article class="project project--big spotlight tilt reveal" data-cat="client mobile">
-            <div class="project__art art--transport" aria-hidden="true"><span></span><span></span><span></span></div>
-            <p class="project__tag">Client · Web + Mobile</p>
-            <h3>SSK Transport Platform</h3>
-            <p>A suite of web and mobile apps for transport operations: trips, fleet, records and reporting, with secure logins, role permissions and management dashboards.</p>
-            <ul class="tags"><li>Laravel</li><li>React</li><li>React Native</li><li>MySQL</li></ul>
-          </article>
-          <article class="project project--big spotlight tilt reveal" data-cat="client">
+          <article class="project project--big spotlight tilt reveal" data-cat="backend web">
             <div class="project__art art--web" aria-hidden="true"><span></span><span></span><span></span></div>
-            <p class="project__tag">Client · Web platform</p>
-            <h3>saaeda.com Applications</h3>
-            <p>Multiple production applications for saaeda.com: APIs, admin panels and user management built for reliability and growth.</p>
-            <ul class="tags"><li>Laravel</li><li>React</li><li>REST APIs</li></ul>
+            <p class="project__tag">Built 0 → 100% · Full-stack</p>
+            <h3>saaeda.com</h3>
+            <p>A complete web platform I built alone, from first idea to production: architecture, database, Laravel REST API, admin panel, responsive front end, deployment and ongoing maintenance.</p>
+            <ul class="tags"><li>PHP</li><li>Laravel</li><li>MySQL</li><li>REST API</li><li>Front end</li></ul>
             <a class="project__link" href="https://saaeda.com" target="_blank" rel="noopener noreferrer">Visit saaeda.com <span aria-hidden="true">↗</span></a>
           </article>
-          <article class="project spotlight tilt reveal" data-cat="ai mobile">
-            <p class="project__tag">AI · Production</p>
+          <article class="project project--big spotlight tilt reveal" data-cat="backend web mobile">
+            <div class="project__art art--transport" aria-hidden="true"><span></span><span></span><span></span></div>
+            <p class="project__tag">Client · API + Web + Mobile</p>
+            <h3>SSK Transport Platform</h3>
+            <p>Laravel APIs powering a React admin dashboard and a React Native app for trips, fleet, records and reporting, with role-based access and an indexed MySQL schema.</p>
+            <ul class="tags"><li>Laravel</li><li>React</li><li>React Native</li><li>MySQL</li></ul>
+          </article>
+          <article class="project spotlight tilt reveal" data-cat="ai backend web">
+            <p class="project__tag">AI · LLM · Production</p>
             <h3>AI Customer Support Platform</h3>
             <p>LLM chatbot with RAG, a Node.js back end with RBAC and payments, and React analytics dashboards.</p>
-            <ul class="tags"><li>Gemini</li><li>RAG</li><li>Node.js</li></ul>
+            <ul class="tags"><li>Gemini</li><li>RAG</li><li>Node.js</li><li>React</li></ul>
           </article>
-          <article class="project spotlight tilt reveal" data-cat="ai">
+          <article class="project spotlight tilt reveal" data-cat="ai backend">
             <p class="project__tag">AI · RAG</p>
             <h3>Document Intelligence System</h3>
             <p>LangChain and ChromaDB RAG pipeline with multi-LLM fallback and FastAPI. 90%+ retrieval accuracy.</p>
@@ -469,8 +605,8 @@
             <p>Tableau and Power BI dashboards with modelled data, DAX measures and drill-downs into KPIs.</p>
             <ul class="tags"><li>Tableau</li><li>Power BI</li><li>SQL</li></ul>
           </article>
-          <article class="project spotlight tilt reveal" data-cat="ai data">
-            <p class="project__tag">Machine learning</p>
+          <article class="project spotlight tilt reveal" data-cat="ai backend">
+            <p class="project__tag">Machine learning · APIs</p>
             <h3>Prediction &amp; Vision APIs</h3>
             <p>Diabetes-progression SVR model and MNIST digit recogniser (97%+), served as REST APIs.</p>
             <ul class="tags"><li>scikit-learn</li><li>FastAPI</li></ul>
@@ -484,9 +620,9 @@
       <div class="wrap">
         <div class="split-head">
           <div class="section__head reveal">
-            <p class="kicker"><span>06</span> Toolbox</p>
+            <p class="kicker"><span>07</span> Toolbox</p>
             <h2>Skills &amp; technologies.</h2>
-            <p class="lead">From Laravel APIs to React Native apps, Salesforce, Power BI and AI, here is the toolbox I use to ship real products.</p>
+            <p class="lead">Backend first, with PHP, Laravel, SQL, testing and DevOps, plus the front-end, mobile and AI skills to ship complete products.</p>
           </div>
 
           <!-- Coding illustration -->
@@ -525,14 +661,14 @@
           </figure>
         </div>
         <div class="skills">
-          <div class="skill-group reveal"><h3>Back end</h3><ul class="tags"><li>Laravel</li><li>PHP</li><li>Node.js</li><li>Express</li><li>Python</li><li>FastAPI</li><li>REST</li></ul></div>
-          <div class="skill-group reveal"><h3>Front end</h3><ul class="tags"><li>React</li><li>JavaScript</li><li>TypeScript</li><li>HTML/CSS</li><li>Dashboards</li></ul></div>
-          <div class="skill-group reveal"><h3>Mobile</h3><ul class="tags"><li>React Native</li><li>iOS</li><li>Android</li><li>Push notifications</li></ul></div>
-          <div class="skill-group reveal"><h3>Salesforce</h3><ul class="tags"><li>Apex</li><li>Triggers</li><li>LWC</li><li>Flows</li><li>SOQL</li></ul></div>
-          <div class="skill-group reveal"><h3>Data &amp; BI</h3><ul class="tags"><li>Tableau</li><li>Power BI</li><li>DAX</li><li>SQL</li><li>ETL</li><li>Pandas</li></ul></div>
-          <div class="skill-group reveal"><h3>AI / ML</h3><ul class="tags"><li>LLMs</li><li>RAG</li><li>LangChain</li><li>PyTorch</li><li>TensorFlow</li><li>scikit-learn</li></ul></div>
-          <div class="skill-group reveal"><h3>Security</h3><ul class="tags"><li>Auth &amp; RBAC</li><li>OWASP</li><li>Input validation</li><li>HTTPS/HSTS</li></ul></div>
-          <div class="skill-group reveal"><h3>DevOps &amp; Network</h3><ul class="tags"><li>Docker</li><li>Git</li><li>CI/CD</li><li>Cisco networking</li></ul></div>
+          <div class="skill-group skill-group--hl reveal"><h3>PHP &amp; Laravel</h3><ul class="tags"><li>PHP 8</li><li>Laravel</li><li>Eloquent</li><li>Sanctum</li><li>Policies</li><li>Form Requests</li><li>API Resources</li><li>Queues &amp; Jobs</li><li>Events</li></ul></div>
+          <div class="skill-group reveal"><h3>Architecture</h3><ul class="tags"><li>OOP</li><li>SOLID</li><li>Design patterns</li><li>Service / Action</li><li>Repository</li><li>DTOs</li><li>DI</li></ul></div>
+          <div class="skill-group reveal"><h3>APIs &amp; HTTP</h3><ul class="tags"><li>REST</li><li>Versioning</li><li>Auth (JWT/OAuth2)</li><li>Rate limiting</li><li>Webhooks</li><li>3rd-party APIs</li></ul></div>
+          <div class="skill-group reveal"><h3>Databases</h3><ul class="tags"><li>MySQL</li><li>PostgreSQL</li><li>Schema design</li><li>Indexing</li><li>Query optimisation</li><li>Redis</li></ul></div>
+          <div class="skill-group reveal"><h3>Testing</h3><ul class="tags"><li>PHPUnit</li><li>Pest</li><li>Feature tests</li><li>Integration tests</li><li>Factories &amp; fakes</li></ul></div>
+          <div class="skill-group reveal"><h3>DevOps &amp; Teamwork</h3><ul class="tags"><li>Git</li><li>GitHub PRs</li><li>Code review</li><li>Docker</li><li>GitHub Actions CI/CD</li><li>Linux / Nginx</li></ul></div>
+          <div class="skill-group reveal"><h3>Front end &amp; Mobile</h3><ul class="tags"><li>React</li><li>TypeScript</li><li>JavaScript</li><li>HTML/CSS</li><li>React Native</li></ul></div>
+          <div class="skill-group reveal"><h3>AI, Data &amp; CRM</h3><ul class="tags"><li>LLMs</li><li>RAG</li><li>LangChain</li><li>Python</li><li>Power BI</li><li>Tableau</li><li>Salesforce</li></ul></div>
         </div>
 
         <div class="edu">
@@ -548,9 +684,9 @@
     <section class="section contact" id="contact">
       <div class="contact__bg" aria-hidden="true"><div class="blob blob--1"></div><div class="blob blob--2"></div></div>
       <div class="wrap contact__inner">
-        <p class="kicker kicker--center reveal"><span>07</span> Contact</p>
+        <p class="kicker kicker--center reveal"><span>08</span> Contact</p>
         <h2 class="contact__title reveal">Let's build something <span class="gradient-text">great together.</span></h2>
-        <p class="lead reveal">Freelance projects, full-time roles or remote work. I usually reply within 24 hours.</p>
+        <p class="lead reveal">Hiring a Laravel backend or full-stack engineer? Let's talk. I usually reply within 24 hours. <a class="inline-link" href="cv.html">View my CV →</a></p>
         <div class="contact__grid reveal">
           <a class="contact-card spotlight" href="mailto:sarmand00369777@gmail.com">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>

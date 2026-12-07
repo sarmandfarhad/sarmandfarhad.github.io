@@ -82,7 +82,7 @@
   if (year) year.textContent = String(new Date().getFullYear());
 
   /* ---------- Typing roles ---------- */
-  var roles = ['Full-Stack Engineer', 'Mobile App Developer', 'Salesforce Developer', 'Senior Data Analyst', 'Tableau & Power BI Expert', 'AI / LLM Engineer'];
+  var roles = ['Laravel Backend Engineer', 'REST API Developer', 'Full-Stack Developer', 'Front-end Developer', 'Mobile App Developer', 'LLM / AI Engineer'];
   var typedEl = $('#typed');
   var typingStarted = false;
   function startTyping() {
@@ -157,6 +157,29 @@
   } else {
     reveals.forEach(show);
   }
+
+  /* ---------- Code tabs (accessible: click + arrow keys) ---------- */
+  var tabs = $$('.codebox__tab');
+  function selectTab(tab, focus) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.classList.toggle('is-on', on);
+      t.setAttribute('aria-selected', String(on));
+      t.tabIndex = on ? 0 : -1;
+      var panel = document.getElementById(t.getAttribute('aria-controls'));
+      if (panel) panel.hidden = !on;
+    });
+    if (focus) tab.focus();
+  }
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener('click', function () { selectTab(tab, false); });
+    tab.addEventListener('keydown', function (e) {
+      var j = e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowLeft' ? i - 1 : null;
+      if (j === null) return;
+      e.preventDefault();
+      selectTab(tabs[(j + tabs.length) % tabs.length], true);
+    });
+  });
 
   /* ---------- Project filters ---------- */
   var filters = $$('.filter');
