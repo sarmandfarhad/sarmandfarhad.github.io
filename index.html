@@ -16,9 +16,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="assets/css/style.css?v=4">
-  <script src="assets/js/theme.js?v=4"></script>
-  <script src="assets/js/main.js?v=4" defer></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=5">
+  <script src="assets/js/theme.js?v=5"></script>
+  <script src="assets/js/main.js?v=5" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -42,7 +42,7 @@
       </a>
       <nav class="nav__links" id="navLinks" aria-label="Primary">
         <a href="#about">About</a>
-        <a href="#expertise">Services</a>
+        <a href="#erp">ERP</a>
         <a href="#backend">Backend</a>
         <a href="#experience">Experience</a>
         <a href="#projects">Work</a>
@@ -80,7 +80,7 @@
             <span class="hero__role-pre">I build as a</span>
             <span class="typed" id="typed" aria-live="polite">Laravel Backend Engineer</span><span class="caret" aria-hidden="true"></span>
           </p>
-          <p class="lead in" data-in="5">Backend engineer specialising in <strong>PHP &amp; Laravel</strong>: secure REST APIs, clean architecture, optimised databases and tested code. Full-stack across React web and React Native mobile, plus LLM/AI features. I built <strong>saaeda.com</strong> end to end and shipped production apps for <strong>SSK Transport</strong>.</p>
+          <p class="lead in" data-in="5">Backend engineer specialising in <strong>PHP &amp; Laravel</strong>: secure REST APIs, clean architecture, optimised databases and tested code. Full-stack across React web and React Native mobile, plus LLM/AI features. Full-stack developer at <strong>saaeda</strong>, where I built saaeda.com end to end. I've also shipped apps for <strong>SSK Transport</strong> and I'm building a full <strong>distribution ERP</strong>.</p>
           <div class="hero__cta in" data-in="6">
             <a class="btn btn--primary magnetic" href="#projects">
               <span>See my work</span>
@@ -213,7 +213,7 @@
         </div>
         <div class="about__body">
           <p class="reveal">I'm a Software Engineer from Koya University who works across the whole product: <strong>web and mobile apps</strong>, <strong>Salesforce CRM</strong>, <strong>business intelligence</strong> and <strong>applied AI</strong>. I can take an idea from the database schema to the app on your phone to the dashboard your managers read every morning.</p>
-          <p class="reveal">As a full-stack developer I built <strong>saaeda.com</strong> from zero to launch, and multiple applications for <strong>SSK Transport</strong>. Security is built in from day one: authentication, role-based access, validated input and hardened deployments.</p>
+          <p class="reveal">I work full-time as a full-stack developer at <strong>saaeda</strong>, where I built <strong>saaeda.com</strong> from zero to launch. I have also built multiple applications for <strong>SSK Transport</strong>. Security is built in from day one: authentication, role-based access, validated input and hardened deployments.</p>
           <div class="stats reveal">
             <div class="stat"><strong><span class="count" data-to="5">0</span></strong><small>Disciplines: web, mobile, CRM, BI, AI</small></div>
             <div class="stat"><strong><span class="count" data-to="100">0</span>K+</strong><small>Documents indexed with sub-second search</small></div>
@@ -273,11 +273,79 @@
       </div>
     </section>
 
+    <!-- ================= NOW BUILDING: ERP ================= -->
+    <section class="section erp" id="erp">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <p class="kicker"><span>03</span> Now building</p>
+          <h2>Cashvan &amp; Sales-Rep <span class="gradient-text">ERP system.</span></h2>
+          <p class="lead">A distribution ERP for <strong>Al Malek Poultry</strong>: one admin dashboard and two field apps that share live data, so an order taken by a sales rep reaches the cash-van driver and the accounts straight away.</p>
+        </div>
+
+        <div class="erp__stage reveal">
+          <div class="browser">
+            <div class="browser__bar">
+              <i></i><i></i><i></i>
+              <span class="browser__url">erp · Admin dashboard</span>
+              <div class="langswitch" role="group" aria-label="Dashboard language">
+                <button type="button" class="langswitch__btn is-on" data-erp-lang="en" aria-pressed="true">EN</button>
+                <button type="button" class="langswitch__btn" data-erp-lang="ar" aria-pressed="false">عربي</button>
+              </div>
+            </div>
+            <div class="browser__view">
+              <img class="erp-shot is-on" data-erp-shot="en" src="assets/img/erp/dashboard-en.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="ERP admin dashboard in English: sales, cash collected, expenses, team on duty, a weekly sales chart and the best-performing reps and drivers">
+              <img class="erp-shot" data-erp-shot="ar" src="assets/img/erp/dashboard-ar.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="The same ERP dashboard in Arabic, with a right-to-left layout">
+            </div>
+          </div>
+
+          <figure class="erp__phone erp__phone--a float">
+            <div class="phone phone--img"><div class="phone__notch"></div><div class="phone__screen"><img src="assets/img/erp/rep-app.webp" width="560" height="1204" loading="lazy" decoding="async" alt="Sales-rep app home screen: today's route, markets to visit and the next market"></div></div>
+            <figcaption>Rep app</figcaption>
+          </figure>
+          <figure class="erp__phone erp__phone--b float">
+            <div class="phone phone--img"><div class="phone__notch"></div><div class="phone__screen"><img src="assets/img/erp/cashvan-app.webp" width="560" height="1204" loading="lazy" decoding="async" alt="Cash-van driver app home screen: orders to deliver, cartons left and cash to collect"></div></div>
+            <figcaption>Cashvan app</figcaption>
+          </figure>
+        </div>
+
+        <div class="erp__grid">
+          <article class="erp-app reveal">
+            <p class="erp-app__tag">Web · desktop, tablet &amp; phone</p>
+            <h3>Admin dashboard</h3>
+            <p>14 modules: users, products, inventory, invoices, receipts, accounting, loans, route schedules, HR (attendance, check-in/out approvals, payroll), notifications, markets, neighbourhoods and settings. Every list has filters and Excel export.</p>
+          </article>
+          <article class="erp-app reveal">
+            <p class="erp-app__tag">Mobile · Android APK</p>
+            <h3>Sales-rep app</h3>
+            <p>Weekly routes grouped by neighbourhood, GPS check-in at each market and pre-sale orders sent straight to the delivery team. Checking out early asks the admin for approval.</p>
+          </article>
+          <article class="erp-app reveal">
+            <p class="erp-app__tag">Mobile · Android APK</p>
+            <h3>Cash-van app</h3>
+            <p>Delivers the reps' orders, collects cash or credit (with old balances), sells leftover van stock, and adds new markets with admin approval.</p>
+          </article>
+        </div>
+
+        <ul class="erp__facts reveal">
+          <li><b>3 apps</b><span>one shared data model</span></li>
+          <li><b>14 modules</b><span>finance, stock, HR, field team</span></li>
+          <li><b>EN · AR · KU</b><span>full right-to-left support</span></li>
+          <li><b>Approvals</b><span>check-out, new markets, loans</span></li>
+        </ul>
+
+        <div class="erp__status reveal">
+          <span class="pulse" aria-hidden="true"></span>
+          <p><strong>Status:</strong> the user interface is complete across all three apps. I'm now building the <strong>Laravel REST API</strong> (auth, roles, orders, stock, accounting) that replaces the prototype data layer, and packaging the field apps for Android.</p>
+          <ul class="tags"><li>Laravel</li><li>REST API</li><li>MySQL</li><li>JavaScript</li><li>Responsive UI</li><li>i18n / RTL</li></ul>
+        </div>
+      </div>
+    </section>
+
     <!-- ================= BACKEND ENGINEERING ================= -->
     <section class="section" id="backend">
       <div class="wrap">
         <div class="section__head reveal">
-          <p class="kicker"><span>03</span> Backend engineering</p>
+          <p class="kicker"><span>04</span> Backend engineering</p>
           <h2>How I build <span class="gradient-text">Laravel back ends.</span></h2>
           <p class="lead">Thin controllers, focused actions, validated input, optimised queries and tests for every endpoint. This is the request flow I design for.</p>
         </div>
@@ -403,7 +471,7 @@
     <section class="section mobile" id="mobile">
       <div class="wrap">
         <div class="section__head section__head--center reveal">
-          <p class="kicker"><span>04</span> Mobile apps</p>
+          <p class="kicker"><span>05</span> Mobile apps</p>
           <h2>Apps that live <span class="gradient-text">in your pocket.</span></h2>
           <p class="lead">Native-feeling iOS and Android apps built with React Native, backed by secure Laravel and Node.js APIs.</p>
         </div>
@@ -484,16 +552,27 @@
     <section class="section section--alt" id="experience">
       <div class="wrap">
         <div class="section__head reveal">
-          <p class="kicker"><span>05</span> Experience</p>
+          <p class="kicker"><span>06</span> Experience</p>
           <h2>Where I've delivered.</h2>
         </div>
         <ol class="timeline" id="timeline">
           <li class="tl reveal">
-            <div class="tl__when">Freelance</div>
+            <div class="tl__when">Present</div>
             <div class="tl__card spotlight">
-              <h3>Full-Stack Developer <span>saaeda.com · built 0 → 100%</span></h3>
+              <h3>Full-Stack Developer <span>saaeda · full-time</span></h3>
               <ul>
-                <li>Built saaeda.com <strong>from scratch to launch as the sole full-stack developer</strong>: requirements, architecture, database design, Laravel back end, front end and deployment.</li>
+                <li>Full-stack developer at saaeda. I built the company site, saaeda.com, <strong>from scratch to launch as its sole developer</strong>: requirements, architecture, database design, Laravel back end, front end and deployment.</li>
+          <li class="tl reveal">
+            <div class="tl__when">Now</div>
+            <div class="tl__card spotlight">
+              <h3>Full-Stack Developer <span>Al Malek Poultry · ERP</span></h3>
+              <ul>
+                <li>Building a Cashvan &amp; Sales-Rep distribution ERP: an admin dashboard with 14 modules plus two field apps for sales reps and cash-van drivers.</li>
+                <li>Delivered the complete, responsive UI in English, Arabic and Kurdish, with right-to-left layouts, dark mode and Excel export.</li>
+                <li>Now building the Laravel REST API: authentication, roles, orders, stock, invoices, accounting and approval workflows.</li>
+              </ul>
+            </div>
+          </li>
                 <li>Designed the REST APIs, admin panel and secure user management (authentication, roles &amp; permissions, validation).</li>
                 <li>Own production end to end: releases, troubleshooting, performance and new features, all managed with Git and GitHub.</li>
               </ul>
@@ -548,7 +627,7 @@
     <section class="section" id="projects">
       <div class="wrap">
         <div class="section__head reveal">
-          <p class="kicker"><span>06</span> Selected work</p>
+          <p class="kicker"><span>07</span> Selected work</p>
           <h2>Things I've built.</h2>
         </div>
         <div class="filters reveal" role="group" aria-label="Filter projects">
@@ -560,11 +639,19 @@
           <button type="button" class="filter" data-filter="data">Data</button>
         </div>
         <div class="projects" id="projectGrid">
+          <article class="project project--big project--shot spotlight tilt reveal" data-cat="backend web mobile">
+            <div class="project__shot"><img src="assets/img/erp/dashboard-en.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Al Malek Poultry ERP admin dashboard"></div>
+            <p class="project__tag">In progress · ERP</p>
+            <h3>Cashvan &amp; Sales-Rep ERP</h3>
+            <p>An admin dashboard plus rep and cash-van apps for a poultry distributor: routes, GPS check-in, orders, deliveries, cash and credit, stock, accounting and HR. Trilingual with right-to-left support.</p>
+            <ul class="tags"><li>Laravel</li><li>REST API</li><li>JavaScript</li><li>MySQL</li><li>i18n / RTL</li></ul>
+            <a class="project__link" href="#erp">See the case study <span aria-hidden="true">↓</span></a>
+          </article>
           <article class="project project--big spotlight tilt reveal" data-cat="backend web">
             <div class="project__art art--web" aria-hidden="true"><span></span><span></span><span></span></div>
-            <p class="project__tag">Built 0 → 100% · Full-stack</p>
+            <p class="project__tag">Current role · Built 0 → 100%</p>
             <h3>saaeda.com</h3>
-            <p>A complete web platform I built alone, from first idea to production: architecture, database, Laravel REST API, admin panel, responsive front end, deployment and ongoing maintenance.</p>
+            <p>The company site of saaeda, where I work as a full-stack developer. I built it alone, from first idea to production: architecture, database, Laravel REST API, admin panel, responsive front end, deployment and ongoing maintenance.</p>
             <ul class="tags"><li>PHP</li><li>Laravel</li><li>MySQL</li><li>REST API</li><li>Front end</li></ul>
             <a class="project__link" href="https://saaeda.com" target="_blank" rel="noopener noreferrer">Visit saaeda.com <span aria-hidden="true">↗</span></a>
           </article>
@@ -620,7 +707,7 @@
       <div class="wrap">
         <div class="split-head">
           <div class="section__head reveal">
-            <p class="kicker"><span>07</span> Toolbox</p>
+            <p class="kicker"><span>08</span> Toolbox</p>
             <h2>Skills &amp; technologies.</h2>
             <p class="lead">Backend first, with PHP, Laravel, SQL, testing and DevOps, plus the front-end, mobile and AI skills to ship complete products.</p>
           </div>
@@ -684,7 +771,7 @@
     <section class="section contact" id="contact">
       <div class="contact__bg" aria-hidden="true"><div class="blob blob--1"></div><div class="blob blob--2"></div></div>
       <div class="wrap contact__inner">
-        <p class="kicker kicker--center reveal"><span>08</span> Contact</p>
+        <p class="kicker kicker--center reveal"><span>09</span> Contact</p>
         <h2 class="contact__title reveal">Let's build something <span class="gradient-text">great together.</span></h2>
         <p class="lead reveal">Hiring a Laravel backend or full-stack engineer? Let's talk. I usually reply within 24 hours. <a class="inline-link" href="cv.html">View my CV →</a></p>
         <div class="contact__grid reveal">

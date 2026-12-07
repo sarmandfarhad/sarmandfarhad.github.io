@@ -181,6 +181,16 @@
     });
   });
 
+  /* ---------- ERP dashboard language switch ---------- */
+  var langBtns = $$('[data-erp-lang]');
+  langBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var lang = btn.getAttribute('data-erp-lang');
+      langBtns.forEach(function (b) { var on = b === btn; b.classList.toggle('is-on', on); b.setAttribute('aria-pressed', String(on)); });
+      $$('[data-erp-shot]').forEach(function (img) { img.classList.toggle('is-on', img.getAttribute('data-erp-shot') === lang); });
+    });
+  });
+
   /* ---------- Project filters ---------- */
   var filters = $$('.filter');
   var projects = $$('#projectGrid .project');
