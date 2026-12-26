@@ -82,7 +82,7 @@
   if (year) year.textContent = String(new Date().getFullYear());
 
   /* ---------- Typing roles ---------- */
-  var roles = ['Laravel Backend Engineer', 'REST API Developer', 'Full-Stack Developer', 'Front-end Developer', 'Mobile App Developer', 'LLM / AI Engineer'];
+  var roles = ['Laravel Backend Engineer', 'REST API Developer', 'Full-Stack Developer', 'Front-end Developer', 'Mobile App Developer', 'Data Engineer', 'LLM / AI Engineer'];
   var typedEl = $('#typed');
   var typingStarted = false;
   function startTyping() {

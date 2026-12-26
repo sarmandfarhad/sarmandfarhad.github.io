@@ -1,0 +1,9 @@
+/* Two-page print layout for cv-data-engineer.html (loaded after cv.css) */
+.skills div { grid-template-columns: 32mm 1fr; }
+@page { size: A4; margin: 13mm 14mm; }
+@media print {
+  .cv { width: auto; padding: 0; border: 0; }
+  .cv::before { display: none; }
+  .skills div { grid-template-columns: 32mm 1fr; }
+  h2, .job header { break-after: avoid; }
+}
